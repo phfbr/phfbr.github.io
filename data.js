@@ -281,7 +281,7 @@ window.PROJ = [
   tech:["Python","Power BI","Power Query","DAX"],
   img:[["goias-1.webp",{pt:"Visão geral da campanha",en:"Season overview",es:"Visión general de la campaña"}],["goias-2.webp",{pt:"Performance coletiva",en:"Team performance",es:"Rendimiento colectivo"}],["goias-3.webp",{pt:"Análise de partidas",en:"Match analysis",es:"Análisis de partidos"}],["goias-4.webp",{pt:"Análise tática",en:"Tactical analysis",es:"Análisis táctico"}],["goias-5.webp",{pt:"Desempenho individual",en:"Individual performance",es:"Rendimiento individual"}]]},
 
- {id:"vila",g:"aut",pub:[2026,10],gh:"vila-nova-sub20-performance-hub-",t:["Python","Power BI"],
+ {id:"vila",g:"aut",pub:[2026,10],gh:"vila-nova-sub20-performance-hub",t:["Python","Power BI"],
   n:{pt:"Vila Nova Sub-20 Performance Hub",en:"Vila Nova U-20 Performance Hub",es:"Vila Nova Sub-20 Performance Hub"},
   cat:{pt:"Esportes",en:"Sports",es:"Deportes"},
   x:{pt:"Sete partidas do Brasileiro Sub-20 B de 2026 com dados das súmulas oficiais da CBF, tratados em Python e analisados em cinco páginas.",
