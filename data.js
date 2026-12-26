@@ -193,7 +193,7 @@ window.PROJ = [
   img:[["selic-1.webp",{pt:"Pergunta e resumo",en:"Question and summary",es:"Pregunta y resumen"}],["selic-2.webp",{pt:"Resultados por período",en:"Results by period",es:"Resultados por período"}],["selic-3.webp",{pt:"Defasagens",en:"Lags",es:"Rezagos"}],["selic-4.webp",{pt:"Histórico desde 2012",en:"History since 2012",es:"Histórico desde 2012"}],["selic-5.webp",{pt:"Goiás e Brasil",en:"Goiás and Brazil",es:"Goiás y Brasil"}]],
   nt:{pt:"Dados públicos do Banco Central e do IBGE, sujeitos a revisão. O relatório está em português.",en:"Public data from Brazil's central bank and IBGE, subject to revision. The report is in Portuguese.",es:"Datos públicos del Banco Central y del IBGE de Brasil, sujetos a revisión. El informe está en portugués."}},
 
- {id:"rh",g:"pro",t:["Power BI","SQL","Excel avançado","ERP Senior"],
+ {id:"rh",g:"pro",gh:"nexumana-people-analytics",t:["Power BI","SQL","Excel avançado","ERP Senior"],
   n:{pt:"Gestão Estratégica de RH",en:"Strategic HR Management",es:"Gestión Estratégica de RR. HH."},
   cat:{pt:"People Analytics",en:"People Analytics",es:"People Analytics"},
   x:{pt:"Painel de RH em Power BI com oito páginas: quadro, movimentação, folha, cotas legais, treinamentos e rotatividade. Baseado em um projeto real, recriado com dados fictícios.",
