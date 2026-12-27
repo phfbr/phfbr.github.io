@@ -31,7 +31,7 @@ const skillIcon=(s,i)=>I[SKILL_ICONS[s.k]||[null,null,null,null,"pie","flow","la
 function experience(){
  const j=JOBS[job];
  $("#jt").innerHTML=JOBS.map((j,i)=>`<button type="button" aria-pressed="${i===job}" data-job="${i}">${I.brief}<span><b>${j.co}</b><small>${date(j.s)} – ${date(j.e)}</small></span></button>`).join("");
- $("#job").innerHTML=`<div class="anim"><h3>${L(j.role)} · ${j.co}</h3><p class="mut">${L(j.dur)} · ${L(j.type)}</p><ul>${L(j.b).map(x=>`<li>${x}</li>`).join("")}</ul>${tags(j.t)}</div>`;
+ $("#job").innerHTML=`<div class="anim"><h3>${L(j.role)} - ${j.co}</h3><p class="mut">${L(j.dur)} - ${L(j.type)}</p><ul>${L(j.b).map(x=>`<li>${x}</li>`).join("")}</ul>${tags(j.t)}</div>`;
 }
 
 function skills(){
