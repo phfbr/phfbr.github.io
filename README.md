@@ -1,6 +1,6 @@
 # Portfólio · Pedro Henrique Barbosa
 
-Portfólio pessoal de Análise de Dados e BI, em português, inglês e espanhol, com modo claro e escuro.
+Portfólio pessoal de Análise de Dados e BI, em português, inglês e espanhol, em tema escuro.
 
 Site estático (HTML, CSS e JavaScript), sem build e sem dependências para instalar.
 

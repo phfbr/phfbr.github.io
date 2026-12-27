@@ -97,27 +97,19 @@ function render(){
  $("#nums").innerHTML=[["brief","st.1"],["building","st.2"],["layers","st.3"]].map(([i,k])=>`<div class="num">${I[i]}<div><b>${T(k+"b")}</b><span>${T(k)}</span></div></div>`).join("");
  $("#lv").innerHTML=[["PT","l.pt","lv.n"],["EN","l.en","lv.i"],["ES","l.es","lv.i"]].map(([c,n,v])=>`<li><em>${c}</em><b>${T(n)}</b><span>${T(v)}</span></li>`).join("");
  $("#ct").innerHTML=CONTACTS.map(([i,n,h,k])=>link(i==="wa"?h+"?text="+encodeURIComponent(T("wa.msg")):h,`${I[i]}${n}<small>${T(k)}</small>`)).join("");
- $("#theme").setAttribute("aria-label",T(root.dataset.theme==="light"?"theme.dark":"theme.light"));
  $("#menu").setAttribute("aria-label",EXTRA[lang].menu);
  experience();skills();showcase();projects();mosaic();
-}
-function theme(t){
- root.dataset.theme=t;
- $("#theme").innerHTML=I[t==="light"?"moon":"sun"];
- $("#theme").setAttribute("aria-label",T(t==="light"?"theme.dark":"theme.light"));
 }
 
 $$("[data-ic]").forEach(e=>e.insertAdjacentHTML("afterbegin",I[e.dataset.ic]));
 $("#social").innerHTML=CONTACTS.map(([i,n,h])=>link(h,I[i],`aria-label="${n}"`)).join("");
-theme(store.get("pb-mode")==="light"?"light":"dark");
 render();fromHash();
 addEventListener("hashchange",fromHash);
 
 document.addEventListener("click",e=>{
  if(e.target===$("#dlg")){$("#dlg").close();return}
  const b=e.target.closest("button");if(!b)return;const d=b.dataset;
- if(b.id==="theme"){theme(root.dataset.theme==="light"?"dark":"light");store.set("pb-mode",root.dataset.theme)}
- else if(d.lang){lang=d.lang;store.set("pb-lang",lang);render()}
+ if(d.lang){lang=d.lang;store.set("pb-lang",lang);render()}
  else if(d.open)open(d.open);
  else if(d.close!==undefined)$("#dlg").close();
  else if(d.step)move(+d.step);

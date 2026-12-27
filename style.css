@@ -4,7 +4,6 @@
 
 /* Cores: grafite e lima */
 :root{color-scheme:dark;--bg:#030303;--card:#0e0f10f2;--solid:#0e0f10;--ink:#f7f8f4;--mut:#adb0a8;--ln:#24272a;--ac:#b8f23a;--ac2:#e4ff9e;--on:#152000;--fill:var(--ac);--sel:color-mix(in srgb,var(--ac) 14%,var(--solid))}
-:root[data-theme=light]{color-scheme:light;--bg:#f8faf4;--card:#fffffff2;--solid:#fff;--ink:#11140a;--mut:#555a49;--ln:#dce6c8;--ac:#2f8600;--ac2:#3d8f00;--on:#142100;--fill:#a6f019;--sel:#e6fbbf}
 
 /* Base */
 *{box-sizing:border-box;margin:0;padding:0}
