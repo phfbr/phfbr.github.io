@@ -21,7 +21,7 @@ window.UI = {
   "m.screen":"Tela","m.of":"de","m.kpi":"Indicadores em destaque","m.tech":"Tecnologias","m.gh":"Ver código no GitHub","m.close":"Fechar","m.prev":"Tela anterior","m.next":"Próxima tela",
   "sk.k":"Competências","sk.h":"O que eu uso e onde já usei","sk.sub":"Escolha uma competência para ver como eu a aplico e em quais empresas e projetos ela aparece.",
   "sk.tools":"Ferramentas e técnicas","sk.work":"Na experiência profissional","sk.proj":"Nos projetos",
-  "ct.h":"Vamos conversar?","ct.p":"Estou aberto a novas oportunidades em dados. Escolha o canal que preferir: o WhatsApp é o jeito mais rápido de falar comigo.",
+  "ct.h":"Vamos conversar?","ct.p":"Escolha o canal que preferir: o WhatsApp é o jeito mais rápido de falar comigo.",
   "ct.wa":"Enviar mensagem","ct.mail":"Escrever um e-mail","ct.in":"Ver perfil","ct.gh":"Ver repositórios",
   "wa.msg":"Olá, Pedro! Vi seu portfólio.",
   "mo":["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"]
@@ -46,7 +46,7 @@ window.UI = {
   "m.screen":"Screen","m.of":"of","m.kpi":"Key metrics","m.tech":"Technologies","m.gh":"View code on GitHub","m.close":"Close","m.prev":"Previous screen","m.next":"Next screen",
   "sk.k":"Skills","sk.h":"What I use and where I've used it","sk.sub":"Pick a skill to see how I apply it and in which companies and projects it appears.",
   "sk.tools":"Tools and techniques","sk.work":"In my professional experience","sk.proj":"In projects",
-  "ct.h":"Let's talk?","ct.p":"I'm open to new opportunities in data. Choose the channel you prefer: WhatsApp is the fastest way to reach me.",
+  "ct.h":"Let's talk?","ct.p":"Choose the channel you prefer: WhatsApp is the fastest way to reach me.",
   "ct.wa":"Send a message","ct.mail":"Write an email","ct.in":"View profile","ct.gh":"View repositories",
   "wa.msg":"Hi Pedro! I saw your portfolio.",
   "mo":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
@@ -71,7 +71,7 @@ window.UI = {
   "m.screen":"Pantalla","m.of":"de","m.kpi":"Indicadores destacados","m.tech":"Tecnologías","m.gh":"Ver código en GitHub","m.close":"Cerrar","m.prev":"Pantalla anterior","m.next":"Pantalla siguiente",
   "sk.k":"Habilidades","sk.h":"Qué uso y dónde lo he usado","sk.sub":"Elige una habilidad para ver cómo la aplico y en qué empresas y proyectos aparece.",
   "sk.tools":"Herramientas y técnicas","sk.work":"En la experiencia profesional","sk.proj":"En los proyectos",
-  "ct.h":"¿Hablamos?","ct.p":"Estoy abierto a nuevas oportunidades en datos. Elige el canal que prefieras: WhatsApp es la forma más rápida de hablar conmigo.",
+  "ct.h":"¿Hablamos?","ct.p":"Elige el canal que prefieras: WhatsApp es la forma más rápida de hablar conmigo.",
   "ct.wa":"Enviar mensaje","ct.mail":"Escribir un correo","ct.in":"Ver perfil","ct.gh":"Ver repositorios",
   "wa.msg":"¡Hola, Pedro! Vi tu portafolio.",
   "mo":["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"]

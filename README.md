@@ -8,7 +8,11 @@ Site estático (HTML, CSS e JavaScript), sem build e sem dependências para inst
 
 | Arquivo | O que é |
 |---|---|
-| `index.html` | Estrutura, estilos e comportamento da página |
+| `index.html` | Estrutura da página |
+| `style.css` | Visual: cores, layout e telas menores |
+| `app.js` | Monta a página e cuida das interações |
+| `icons.js` | Ícones (Lucide) |
+| `fonts/` | Fontes Sora e Manrope |
 | `data.js` | **Todos os textos** do site nos 3 idiomas: experiências, projetos e competências |
 | `img/` | Foto, miniaturas dos projetos e imagem de prévia para links (`og.jpg`) |
 | `img/g/` | Telas de cada dashboard, mostradas na janela de detalhes |
@@ -19,7 +23,8 @@ Site estático (HTML, CSS e JavaScript), sem build e sem dependências para inst
 
 - **Mudar um texto:** edite `data.js`. Cada texto tem as versões `pt`, `en` e `es`.
 - **Adicionar um projeto:** copie um bloco dentro de `window.PROJ` em `data.js`, ponha as imagens em `img/` (miniatura com o mesmo `id`) e em `img/g/` (telas), e ajuste o número de projetos em `st.3b`.
-- **Trocar a cor de destaque:** altere `--y`, `--ya`, `--yl` e `--yd` no início do `<style>` do `index.html`.
+- **Trocar a cor de destaque:** altere `--ac` e `--ac2` no início do `style.css`.
+- **Escolher os destaques:** ajuste `FEATURED` (vitrine) e `MOSAIC` (telas do topo) no início do `app.js`.
 
 ## Link direto para um projeto
 
