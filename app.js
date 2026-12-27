@@ -146,10 +146,10 @@ if(!still){
  let tilted=null;
  addEventListener("pointermove",e=>{
   if(e.pointerType!=="mouse")return;
-  const c=e.target.closest&&e.target.closest(".card,.num,.skills button,.contacts a,.big");
+  const c=e.target.closest&&e.target.closest(".card,.num,.skills button,.contacts a,.big,.tabs button,#job");
   if(tilted&&tilted!==c)tilted.style.transform="";
   tilted=c;if(!c)return;
-  const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5,k=c.classList.contains("big")?4:8;
+  const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5,k=c.id==="job"?2:c.classList.contains("big")?4:8;
   c.style.transform=`perspective(900px) rotateX(${-y*k}deg) rotateY(${x*k}deg) translateY(-4px)`;
  });
  const box=$("#show");let hold=false;
