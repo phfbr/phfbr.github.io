@@ -5,7 +5,7 @@ const FEATURED=["olist","rh","selic","churn","aurora"];
 const MOSAIC=["olist","rh","cyber","crm"];
 const TOOLS=["Power BI","Python","SQL","Looker Studio"];
 // Textos que só este layout usa.
-const EXTRA={pt:{brand:"Dados & BI",country:"Brasil",tag:"Portfólio de projetos",more:"Ver projeto"},en:{brand:"Data & BI",country:"Brazil",tag:"Project portfolio",more:"View project"},es:{brand:"Datos y BI",country:"Brasil",tag:"Portafolio de proyectos",more:"Ver proyecto"}};
+const EXTRA={pt:{menu:"Menu",brand:"Dados & BI",country:"Brasil",tag:"Portfólio de projetos",more:"Ver projeto"},en:{menu:"Menu",brand:"Data & BI",country:"Brazil",tag:"Project portfolio",more:"View project"},es:{menu:"Menú",brand:"Datos y BI",country:"Brasil",tag:"Portafolio de proyectos",more:"Ver proyecto"}};
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
@@ -98,6 +98,7 @@ function render(){
  $("#lv").innerHTML=[["PT","l.pt","lv.n"],["EN","l.en","lv.i"],["ES","l.es","lv.i"]].map(([c,n,v])=>`<li><em>${c}</em><b>${T(n)}</b><span>${T(v)}</span></li>`).join("");
  $("#ct").innerHTML=CONTACTS.map(([i,n,h,k])=>link(i==="wa"?h+"?text="+encodeURIComponent(T("wa.msg")):h,`${I[i]}${n}<small>${T(k)}</small>`)).join("");
  $("#theme").setAttribute("aria-label",T(root.dataset.theme==="light"?"theme.dark":"theme.light"));
+ $("#menu").setAttribute("aria-label",EXTRA[lang].menu);
  experience();skills();showcase();projects();mosaic();
 }
 function theme(t){
@@ -128,6 +129,14 @@ document.addEventListener("click",e=>{
 });
 $("#dlg").addEventListener("close",()=>{if(location.hash.startsWith("#p-"))history.replaceState(null,"",location.pathname+location.search)});
 addEventListener("keydown",e=>{if($("#dlg").open&&(e.key==="ArrowLeft"||e.key==="ArrowRight"))move(e.key==="ArrowLeft"?-1:1)});
+
+/* Menu do celular: abre no botão; fecha ao escolher, ao tocar fora ou com Esc */
+const menu=open=>{$("#nav-links").classList.toggle("open",open);$("#menu").setAttribute("aria-expanded",open)};
+document.addEventListener("click",e=>{
+ if(e.target.closest("#menu"))menu($("#menu").getAttribute("aria-expanded")!=="true");
+ else if(!e.target.closest("#nav-links")||e.target.closest("a"))menu(false);
+});
+addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
 
 /* Menu: destaque deslizante, seção atual e barra de leitura */
 const indicator=el=>{const s=$(".ind");if(!el){s.style.opacity=0;return}s.style.opacity=1;s.style.width=el.offsetWidth+"px";s.style.transform=`translateX(${el.offsetLeft}px)`};
