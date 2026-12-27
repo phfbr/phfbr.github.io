@@ -171,6 +171,7 @@ footer{padding-block:36px;color:var(--mut);font-size:.85rem;text-align:center}
 /* Cartões reagem ao mouse */
 .card,.num,.skills button,.contacts a,.big,.thumbs button,.tabs button,#job{transition:transform .15s ease-out,border-color .2s,box-shadow .2s}
 .card:hover,.big:hover,.num:hover,.skills button:hover,.contacts a:hover,.thumbs button:hover,.tabs button:hover,#job:hover{border-color:var(--ac);box-shadow:0 18px 44px color-mix(in srgb,var(--ac) 18%,transparent)}
+.tabs button:hover,#job:hover{box-shadow:0 0 0 1px var(--ac),0 0 26px color-mix(in srgb,var(--ac) 45%,transparent)}
 
 /* Janela de detalhes */
 dialog{margin:auto;width:min(960px,94vw);max-height:92vh;border:1px solid var(--ln);border-radius:24px;background:var(--solid);color:var(--ink);padding:28px}
